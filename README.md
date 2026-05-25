@@ -1,17 +1,48 @@
-# firebase_auth_app
+# Provider Task Manager App
 
-A new Flutter project.
+A Flutter Task Manager application built using Provider State Management.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Add Tasks
+- Delete Tasks
+- Mark Tasks as Completed
+- Real-time UI Updates
+- Provider State Management
+- Beautiful UI Design
+- Task Counter
+- Basic Animations
 
-A few resources to get you started if this is your first Flutter project:
+## Technologies Used
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- Provider Package
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## State Management
+
+This project uses Provider instead of setState for better state management and cleaner architecture.
+
+## Screens
+
+- Home Screen
+- Task List Screen
+
+## How to Run
+
+1. Clone the repository
+2. Run:
+
+```bash
+flutter pub get
+```
+
+3. Start the app:
+
+```bash
+flutter run
+```
+
+## Author
+
+Anzala Rehman
